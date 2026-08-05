@@ -20,8 +20,3 @@
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=KushagraMishra08&limit=5&theme=highcontrast&combine_all_yearly_contributions=true)
-
----
-[![](https://komarev.com/ghpvc/username=KushagraMisha08 &icon=5&color=6)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
